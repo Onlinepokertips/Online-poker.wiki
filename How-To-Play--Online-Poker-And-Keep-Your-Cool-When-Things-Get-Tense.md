@@ -11,6 +11,6 @@ These poker tips must have been given to you, but they work. Yoga and meditation
 
 **You Can Compete For Glory In The Baazi Turbo Series.  Billion Gtd**
 
-Have you had a lot of fun lately? Do you require some action? Baazi Turbro Series might make you feel full. Hit the felts until August 21 to enjoy high-octane action going at full speed for a whole week. Tune in every day at 7:30 p.m., Monday through Saturday, for a chance to win one of 25LAC GTD in cash prizes. If you use a couple of these tips, you might feel better about the Game and get less frustrated. online Poker is not a bed of roses, but you can make it more pleasant by lowering your frustration levels.
+Have you had a lot of fun lately? Do you require some action? Baazi Turbro Series might make you feel full. Hit the felts until August 21 to enjoy high-octane action going at full speed for a whole week. Tune in every day at 7:30 p.m., Monday through Saturday, for a chance to win one of 25LAC GTD in cash prizes. If you use a couple of these tips, you might feel better about the Game and get less frustrated. online Poker is not a bed of roses, but you can make it more pleasant by lowering your [frustation leve;s](https://www.jstor.org/stable/975656).
 
 
